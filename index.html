@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MayGlass | Luxury Glassware</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#faf8f5;
+color:#1a1a1a;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.logo{
+font-family:'Cormorant Garamond',serif;
+font-size:38px;
+letter-spacing:4px;
+font-weight:600;
+}
+
+nav a{
+text-decoration:none;
+color:#111;
+margin-left:30px;
+font-size:14px;
+letter-spacing:1px;
+text-transform:uppercase;
+transition:.3s;
+}
+
+nav a:hover{
+opacity:.6;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.35);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:90px;
+letter-spacing:4px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:white;
+color:black;
+text-decoration:none;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-family:'Cormorant Garamond',serif;
+font-size:60px;
+text-align:center;
+margin-bottom:60px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:1.8;
+font-size:18px;
+}
+
+.collection-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.collection-card{
+overflow:hidden;
+}
+
+.collection-card img{
+width:100%;
+height:450px;
+object-fit:cover;
+transition:.6s;
+}
+
+.collection-card:hover img{
+transform:scale(1.08);
+}
+
+.collection-card h3{
+text-align:center;
+margin-top:20px;
+font-size:24px;
+font-family:'Cormorant Garamond',serif;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+}
+
+.product{
+background:white;
+padding:15px;
+transition:.4s;
+}
+
+.product:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.product img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.product h4{
+margin-top:15px;
+font-size:20px;
+font-family:'Cormorant Garamond',serif;
+text-align:center;
+}
+
+.contact{
+max-width:700px;
+margin:auto;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ddd;
+font-size:16px;
+}
+
+textarea{
+height:150px;
+}
+
+button{
+padding:16px;
+background:#111;
+color:white;
+border:none;
+cursor:pointer;
+letter-spacing:2px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:50px;
+text-align:center;
+}
+
+footer h3{
+font-family:'Cormorant Garamond',serif;
+font-size:40px;
+margin-bottom:15px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:55px;
+}
+
+.section-title{
+font-size:42px;
+}
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+nav a{
+margin:0 10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+MAYGLASS
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#collections">Collections</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>MAYGLASS</h1>
+<p>Luxury Glassware Collection</p>
+
+<a href="#collections" class="btn">
+DISCOVER
+</a>
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+About MayGlass
+</h2>
+
+<div class="about">
+
+<p>
+MayGlass là thương hiệu ly thủy tinh mang phong cách tối giản và sang trọng.
+Chúng tôi lựa chọn những thiết kế tinh tế, hiện đại và phù hợp với mọi không gian sống.
+Mỗi chiếc ly không chỉ là vật dụng hàng ngày mà còn là điểm nhấn nghệ thuật cho bàn ăn và góc thưởng thức đồ uống của bạn.
+</p>
+
+</div>
+
+</section>
+
+<section id="collections">
+
+<h2 class="section-title">
+Collections
+</h2>
+
+<div class="collection-grid">
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80">
+<h3>Whisky Collection</h3>
+</div>
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80">
+<h3>Wine Collection</h3>
+</div>
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?auto=format&fit=crop&w=800&q=80">
+<h3>Cocktail Collection</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="products">
+
+<h2 class="section-title">
+Featured Products
+</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80">
+<h4>Crystal Whisky Glass</h4>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80">
+<h4>Premium Wine Glass</h4>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80">
+<h4>Luxury Cocktail Glass</h4>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80">
+<h4>Elegant Tumbler</h4>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">
+SEND MESSAGE
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>MAYGLASS</h3>
+
+<p>Luxury • Minimal • Timeless</p>
+
+</footer>
+
+</body>
+</html>
